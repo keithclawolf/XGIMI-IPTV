@@ -233,6 +233,8 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
 http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-id="625" tvg-name="凤凰卫视资讯台" group-title="港澳频道",凤凰卫视资讯台
 http://183.236.161.115:8960/live1171.m3u8
+#EXTINF:-1 tvg-chno="60" tvg-id="625" tvg-name="凤凰卫视资讯台" group-title="港澳频道",凤凰卫视资讯台
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 #EXTINF:-1 tvg-chno="61" tvg-id="1731" tvg-name="凤凰卫视香港台" group-title="港澳频道",凤凰卫视香港台
 http://183.239.108.37:1698/hls/97/index.m3u8
 #EXTINF:-1 tvg-chno="61" tvg-id="1731" tvg-name="凤凰卫视香港台" group-title="港澳频道",凤凰卫视香港台
