@@ -119,8 +119,12 @@ http://112.92.129.95:9898/hls/43/index.m3u8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-id="45" tvg-name="河北卫视" group-title="卫视频道",河北卫视
 http://112.92.129.95:9898/hls/46/index.m3u8
+#EXTINF:-1 tvg-chno="31" tvg-id="45" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://61.136.172.236:9901/tsfile/live/0117_1.m3u8
 #EXTINF:-1 tvg-chno="32" tvg-id="47" tvg-name="河南卫视" group-title="卫视频道",河南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 tvg-chno="32" tvg-id="47" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://61.136.172.236:9901/tsfile/live/0139_1.m3u8
 #EXTINF:-1 tvg-chno="33" tvg-id="48" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 tvg-chno="33" tvg-id="48" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
@@ -134,9 +138,9 @@ http://120.198.84.146:9901/tsfile/live/1055_1.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-id="46" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-id="46" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-chno="35" tvg-id="46" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://183.11.239.36:808/hls/48/index.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-id="46" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8
 #EXTINF:-1 tvg-chno="36" tvg-id="50" tvg-name="江西卫视" group-title="卫视频道",江西卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-chno="36" tvg-id="50" tvg-name="江西卫视" group-title="卫视频道",江西卫视
@@ -173,6 +177,8 @@ http://112.92.129.95:9898/hls/61/index.m3u8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
 #EXTINF:-1 tvg-chno="44" tvg-id="71" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-id="71" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://183.11.239.36:808/hls/64/index.m3u8
 #EXTINF:-1 tvg-chno="45" tvg-id="77" tvg-name="青海卫视" group-title="卫视频道",青海卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-chno="46" tvg-id="53" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
@@ -229,6 +235,8 @@ http://183.236.161.115:8960/live1171.m3u8
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 #EXTINF:-1 tvg-chno="61" tvg-id="1731" tvg-name="凤凰卫视香港台" group-title="港澳频道",凤凰卫视香港台
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
+#EXTINF:-1 tvg-chno="61" tvg-id="1731" tvg-name="凤凰卫视香港台" group-title="港澳频道",凤凰卫视香港台
+http://183.239.108.37:1698/hls/97/index.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="408" tvg-name="翡翠台" group-title="港澳频道",翡翠台
 http://211.97.63.3:3443/hls/541/index.m3u8
 #EXTINF:-1 tvg-chno="63" tvg-id="409" tvg-name="明珠台" group-title="港澳频道",明珠台
